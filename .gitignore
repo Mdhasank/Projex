@@ -1,0 +1,97 @@
+############################
+# Node / Express Backend
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.pnpm-debug.log
+
+# Environment variables
+.env
+.env.*.local
+
+# Build output
+dist/
+build/
+.tmp/
+temp/
+
+# Logs
+logs/
+*.log
+logs/*.log
+debug.log
+error.log
+
+############################
+# React Frontend
+############################
+# Dependencies
+client/node_modules/
+
+# Production build
+client/build/
+client/dist/
+
+# Environment files
+client/.env
+client/.env.*.local
+
+# Caches
+client/.cache/
+client/.parcel-cache/
+
+############################
+# OS and Editor Files
+############################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+############################
+# IDE / Editor
+############################
+# VSCode
+.vscode/
+.history/
+
+# IntelliJ / WebStorm / JetBrains
+.idea/
+*.iml
+
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+############################
+# Misc / Tools
+############################
+# TypeScript
+*.tsbuildinfo
+
+# dotenv backups
+*.env.backup
+
+# Coverage
+coverage/
+
+# PM2 logs and dumps
+.pm2/
+
+# ESLint cache
+.eslintcache
+
+# Git merge conflicts
+*.orig
